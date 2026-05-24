@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI工具导航 - 发现最实用的AI工具</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: #f7f7f7; color: #333; line-height: 1.6; }
+.container { max-width: 1000px; margin: 0 auto; padding: 20px; }
+header { text-align: center; padding: 60px 0; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; border-radius: 0 0 20px 20px; margin-bottom: 40px; }
+header h1 { font-size: 2.5em; margin-bottom: 10px; }
+header p { font-size: 1.2em; opacity: 0.9; }
+.nav-tags { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 30px 0; }
+.nav-tag { padding: 8px 20px; background: white; border-radius: 20px; text-decoration: none; color: #667eea; font-weight: 500; transition: all 0.3s; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+.nav-tag:hover { transform: translateY(-2px); box-shadow: 0 4px 15px rgba(102,126,234,0.4); }
+.ad-banner { background: #fff; padding: 20px; text-align: center; border-radius: 10px; margin: 30px 0; border: 2px dashed #ddd; min-height: 100px; display: flex; align-items: center; justify-content: center; color: #999; }
+section { background: white; border-radius: 15px; padding: 30px; margin-bottom: 30px; box-shadow: 0 2px 15px rgba(0,0,0,0.05); }
+h2 { color: #667eea; margin-bottom: 20px; font-size: 1.5em; border-left: 4px solid #667eea; padding-left: 15px; }
+.tools-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+.tool-card { border: 1px solid #eee; border-radius: 12px; padding: 20px; transition: all 0.3s; }
+.tool-card:hover { transform: translateY(-3px); box-shadow: 0 5px 20px rgba(0,0,0,0.1); }
+.tool-card h3 { color: #333; margin-bottom: 8px; font-size: 1.1em; }
+.tool-card p { color: #666; font-size: 0.9em; margin-bottom: 12px; }
+.tool-link { display: inline-block; padding: 8px 16px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 6px; font-size: 0.85em; }
+.tool-link:hover { opacity: 0.9; }
+.tag { display: inline-block; padding: 3px 10px; background: #f0f0ff; color: #667eea; border-radius: 4px; font-size: 0.75em; margin-right: 5px; margin-bottom: 8px; }
+footer { text-align: center; padding: 40px; color: #999; font-size: 0.9em; }
+footer a { color: #667eea; text-decoration: none; }
+</style>
+</head>
+<body>
+
+<header>
+<h1>🤖 AI工具导航</h1>
+<p>发现最实用的AI工具，提升工作效率</p>
+<div class="nav-tags">
+<a href="#writing" class="nav-tag">✍️ 写作</a>
+<a href="#image" class="nav-tag">🎨 图像</a>
+<a href="#video" class="nav-tag">🎬 视频</a>
+<a href="#code" class="nav-tag">💻 编程</a>
+<a href="#audio" class="nav-tag">🎵 音频</a>
+<a href="#chat" class="nav-tag">💬 对话</a>
+</div>
+</header>
+
+<div class="container">
+
+<div class="ad-banner">
+📢 广告位招租 - AI相关工具推广 联系：your-email@example.com
+</div>
+
+<section id="writing">
+<h2>✍️ AI写作工具</h2>
+<div class="tools-grid">
+<div class="tool-card">
+<h3>ChatGPT</h3>
+<p>OpenAI开发的大语言模型，支持对话、写作、代码生成</p>
+<span class="tag">对话</span><span class="tag">写作</span>
+<a href="https://chat.openai.com" target="_blank" class="tool-link">访问</a>
+</div>
+<div class="tool-card">
+<h3>Claude</h3>
+<p>Anthropic开发的AI助手，擅长长文本分析和创意写作</p>
+<span class="tag">写作</span><span class="tag">分析</span>
+<a href="https://claude.ai" target="_blank" class="tool-link">访问</a>
+</div>
+<div class="tool-card">
+<h3>文心一言</h3>
+<p>百度开发的中文大模型，支持对话、创作、知识问答</p>
+<span class="tag">中文</span><span class="tag">对话</span>
+<a href="https://yiyan.baidu.com" target="_blank" class="tool-link">访问</a>
+</div>
+<div class="tool-card">
+<h3>通义千问</h3>
+<p>阿里云大模型，支持创意写作、代码生成、知识问答</p>
+<span class="tag">中文</span><span class="tag">编程</span>
+<a href="https://tongyi.aliyun.com" target="_blank" class="tool-link">访问</a>
+</div>
+</div>
+</section>
+
+<section id="image">
+<h2>🎨 AI图像工具</h2>
+<div class="tools-grid">
+<div class="tool-card">
+<h3>Midjourney</h3>
+<p>最强AI绘图工具，生成高质量艺术作品</p>
+<span class="tag">绘图</span><span class="tag">艺术</span>
+<a href="https://midjourney.com" target="_blank" class="tool-link">访问</a>
+</div>
+<div class="tool-card">
+<h3>Stable Diffusion</h3>
+<p>开源AI图像生成模型，本地部署免费使用</p>
+<span class="tag">开源</span><span class="tag">绘图</span>
+<a href="https://stability.ai" target="_blank" class="tool-link">访问</a>
+</div>
+<div class="tool-card">
+<h3>DALL·E 3</h3>
+<p>OpenAI开发的AI绘图工具，生成精准匹配的文字描述</p>
+<span class="tag">绘图</span><span class="tag">设计</span>
+<a href="https://openai.com/dall-e-3" target="_blank" class="tool-link">访问</a>
+</div>
+<div class="tool-card">
+<h3>可图Kito</h3>
+<p>快手开发的免费AI绘图工具，中文友好</p>
+<span class="tag">中文</span><span class="tag">免费</span>
+<a href="https://klingai.com" target="_blank" class="tool-link">访问</a>
+</div>
+</div>
+</section>
+
+<section id="code">
+<h2>💻 AI编程工具</h2>
+<div class="tools-grid">
+<div class="tool-card">
+<h3>Cursor</h3>
+<p>AI代码编辑器，集成GPT-4深度代码生成</p>
+<span class="tag">编程</span><span class="tag">IDE</span>
+<a href="https://cursor.sh" target="_blank" class="tool-link">访问</a>
+</div>
+<div class="tool-card">
+<h3>GitHub Copilot</h3>
+<p>微软AI编程助手，实时代码补全和生成</p>
+<span class="tag">编程</span><span class="tag">代码补全</span>
+<a href="https://github.com/features/copilot" target="_blank" class="tool-link">访问</a>
+</div>
+<div class="tool-card">
+<h3>Windsurf</h3>
+<p>Codeium出品的AI代码编辑器，智能程度高</p>
+<span class="tag">编程</span><span class="tag">IDE</span>
+<a href="https://codeium.com/windsurf" target="_blank" class="tool-link">访问</a>
+</div>
+<div class="tool-card">
+<h3>通义灵码</h3>
+<p>阿里云AI编程助手，支持多种编程语言</p>
+<span class="tag">中文</span><span class="tag">编程</span>
+<a href="https://tongyi.aliyun.com/lingma" target="_blank" class="tool-link">访问</a>
+</div>
+</div>
+</section>
+
+<section id="video">
+<h2>🎬 AI视频工具</h2>
+<div class="tools-grid">
+<div class="tool-card">
+<h3>Sora</h3>
+<p>OpenAI开发的AI视频生成模型</p>
+<span class="tag">视频生成</span><span class="tag">AI</span>
+<a href="https://openai.com/sora" target="_blank" class="tool-link">访问</a>
+</div>
+<div class="tool-card">
+<h3>Runway</h3>
+<p>专业AI视频编辑和生成平台</p>
+<span class="tag">视频编辑</span><span class="tag">AI</span>
+<a href="https://runwayml.com" target="_blank" class="tool-link">访问</a>
+</div>
+<div class="tool-card">
+<h3>PixVerse</h3>
+<p>国产AI视频生成工具，支持多种风格</p>
+<span class="tag">视频</span><span class="tag">国产</span>
+<a href="https://pixverse.com" target="_blank" class="tool-link">访问</a>
+</div>
+<div class="tool-card">
+<h3>可灵KLING</h3>
+<p>快手AI视频生成大模型，支持长视频</p>
+<span class="tag">视频</span><span class="tag">国产</span>
+<a href="https://klingai.com" target="_blank" class="tool-link">访问</a>
+</div>
+</div>
+</section>
+
+<section id="chat">
+<h2>💬 AI对话工具</h2>
+<div class="tools-grid">
+<div class="tool-card">
+<h3>文小言</h3>
+<p>百度AI对话助手，支持多模态交互</p>
+<span class="tag">对话</span><span class="tag">中文</span>
+<a href="https://chat.apple.com" target="_blank" class="tool-link">访问</a>
+</div>
+<div class="tool-card">
+<h3>Kimi</h3>
+<p>月之暗面AI助手，擅长长文本处理</p>
+<span class="tag">对话</span><span class="tag">长文本</span>
+<a href="https://kimi.moonshot.cn" target="_blank" class="tool-link">访问</a>
+</div>
+<div class="tool-card">
+<h3>智谱清言</h3>
+<p>智谱AI对话助手，基于GLM大模型</p>
+<span class="tag">对话</span><span class="tag">中文</span>
+<a href="https://chatglm.cn" target="_blank" class="tool-link">访问</a>
+</div>
+<div class="tool-card">
+<h3>讯飞星火</h3>
+<p>科大讯飞AI大模型，语音交互能力强</p>
+<span class="tag">对话</span><span class="tag">语音</span>
+<a href="https://xinghuo.xfyun.cn" target="_blank" class="tool-link">访问</a>
+</div>
+</div>
+</section>
+
+<section id="audio">
+<h2>🎵 AI音频工具</h2>
+<div class="tools-grid">
+<div class="tool-card">
+<h3>网易天音</h3>
+<p>网易AI音乐生成工具，一键创作歌曲</p>
+<span class="tag">音乐</span><span class="tag">AI</span>
+<a href="https://tianyin.music.163.com" target="_blank" class="tool-link">访问</a>
+</div>
+<div class="tool-card">
+<h3>Suno</h3>
+<p>AI音乐生成工具，可以创作完整歌曲</p>
+<span class="tag">音乐</span><span class="tag">创作</span>
+<a href="https://suno.ai" target="_blank" class="tool-link">访问</a>
+</div>
+<div class="tool-card">
+<h3>剪映</h3>
+<p>字节跳动AI视频编辑，支持语音转字幕</p>
+<span class="tag">视频</span><span class="tag">编辑</span>
+<a href="https://www.jianying.com" target="_blank" class="tool-link">访问</a>
+</div>
+<div class="tool-card">
+<h3>腾讯智影</h3>
+<p>腾讯AI视频工具，支持数字人播报</p>
+<span class="tag">视频</span><span class="tag">数字人</span>
+<a href="https://zenvideo.qq.com" target="_blank" class="tool-link">访问</a>
+</div>
+</div>
+</section>
+
+<div class="ad-banner">
+📢 广告位招租 - AI相关工具推广 联系：your-email@example.com
+</div>
+
+</div>
+
+<footer>
+<p>🤖 AI工具导航 - 发现最实用的AI工具</p>
+<p>联系合作：<a href="mailto:your-email@example.com">your-email@example.com</a></p>
+<br>
+<p>© 2025 AI工具导航. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
